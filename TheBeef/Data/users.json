@@ -1,0 +1,32 @@
+[
+  {
+    "Id": "ecd9aa77-7185-4af2-ac43-9260bac288db",
+    "Name": "John Doe",
+    "Wallet": 5,
+    "Membership": 0
+  },
+  {
+    "Id": "873d1d06-79c7-46d3-8d76-d1c539e1afc9",
+    "Name": "Jane Smith",
+    "Wallet": 40,
+    "Membership": 1
+  },
+  {
+    "Id": "8a77db86-fdb6-4cdd-80f7-9edc83f64524",
+    "Name": "Mike Johnson",
+    "Wallet": 50,
+    "Membership": 0
+  },
+  {
+    "Id": "635ab492-09b6-4204-9a14-512caf4d6dd4",
+    "Name": "Sarah Williams",
+    "Wallet": 200,
+    "Membership": 2
+  },
+  {
+    "Id": "3952bfc6-da89-41b9-8acc-ddb770b809eb",
+    "Name": "David Brown",
+    "Wallet": 30,
+    "Membership": 0
+  }
+]

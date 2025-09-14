@@ -1,0 +1,17 @@
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\bin\Debug\net7.0\TheBeef.exe
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\bin\Debug\net7.0\TheBeef.deps.json
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\bin\Debug\net7.0\TheBeef.runtimeconfig.json
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\bin\Debug\net7.0\TheBeef.dll
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\bin\Debug\net7.0\TheBeef.pdb
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.csproj.AssemblyReference.cache
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.AssemblyInfoInputs.cache
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.AssemblyInfo.cs
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.csproj.CoreCompileInputs.cache
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.dll
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\refint\TheBeef.dll
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.pdb
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.genruntimeconfig.cache
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\ref\TheBeef.dll
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\bin\Debug\net7.0\Newtonsoft.Json.dll
+C:\Dekel\Tishel\Hafifot\TheBeef\TheBeef\obj\Debug\net7.0\TheBeef.csproj.CopyComplete

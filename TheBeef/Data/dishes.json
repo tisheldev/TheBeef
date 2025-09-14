@@ -1,0 +1,27 @@
+[
+  {
+    "Id": "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+    "Name": "Classic Burger",
+    "Price": 45
+  },
+  {
+    "Id": "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q",
+    "Name": "Caesar Salad",
+    "Price": 38
+  },
+  {
+    "Id": "3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r",
+    "Name": "Margherita Pizza",
+    "Price": 55
+  },
+  {
+    "Id": "4d5e6f7g-8h9i-0j1k-2l3m-4n5o6p7q8r9s",
+    "Name": "Chicken Wings",
+    "Price": 42
+  },
+  {
+    "Id": "5e6f7g8h-9i0j-1k2l-3m4n-5o6p7q8r9s0t",
+    "Name": "Chocolate Brownie",
+    "Price": 32
+  }
+]
